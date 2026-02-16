@@ -23,6 +23,6 @@ jobs:
         python -m pip install --upgrade pip
         pip install requests
 
-    - name: Run all tests
+    - name: Run HW3a tests
       run: |
-        python -m unittest discover
+        python -m unittest discover -s GitHubApi567-hw3a
