@@ -25,4 +25,5 @@ jobs:
 
     - name: Run tests
       run: |
+        cd GitHubApi567-hw3a
         python -m unittest discover
